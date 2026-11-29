@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-11-29T00:16:00.279Z",
-  "runCount": 1338,
-  "propertyRowCount": 34425,
-  "uniqueAinCount": 34323,
-  "propertyWithCoordsCount": 31113,
-  "nextCursor": "8518-002-033",
-  "donePageCount": 1519,
+  "builtAt": "2026-11-29T07:51:34.025Z",
+  "runCount": 1339,
+  "propertyRowCount": 34441,
+  "uniqueAinCount": 34339,
+  "propertyWithCoordsCount": 31129,
+  "nextCursor": "8518-011-041",
+  "donePageCount": 1521,
   "jumps": [
     {
       "at": "8448-021-073",
@@ -10191,6 +10191,20 @@
       "to": "8518-002-001",
       "reason": "SOFT_JUMP",
       "hits": 1
+    },
+    {
+      "at": "8518-002-045",
+      "streak": 12,
+      "to": "8518-004-001",
+      "reason": "SOFT_JUMP",
+      "hits": 1
+    },
+    {
+      "at": "8518-004-031",
+      "streak": 12,
+      "to": "8518-011-040",
+      "reason": "SOFT_JUMP",
+      "hits": 1
     }
   ],
   "cities": [
@@ -10204,8 +10218,8 @@
     {
       "city": "Monrovia",
       "slug": "monrovia",
-      "propertyRowCount": 8189,
-      "uniqueAinCount": 8189,
+      "propertyRowCount": 8205,
+      "uniqueAinCount": 8205,
       "areas": []
     },
     {
@@ -56741,6 +56755,45 @@
         {
           "city": "Monrovia",
           "count": 19,
+          "slug": "monrovia"
+        }
+      ],
+      "primaryCity": "Monrovia"
+    },
+    {
+      "id": "RUN-1307-2026-11-29-horizon",
+      "title": "RUN-1307 — perpetual horizon v1 (always-on)",
+      "stream": "serial",
+      "date": "2026-11-29",
+      "validCount": 16,
+      "checks": 45,
+      "start": "2026-11-29T07:51:00.992Z",
+      "end": "8518-011-040",
+      "nextCursor": "8518-011-041",
+      "stop": "SESSION_CAP_KEEP_GOING",
+      "jumps": [
+        {
+          "at": "8518-002-045",
+          "streak": 12,
+          "to": "8518-004-001",
+          "reason": "SOFT_JUMP",
+          "hits": 1
+        },
+        {
+          "at": "8518-004-031",
+          "streak": 12,
+          "to": "8518-011-040",
+          "reason": "SOFT_JUMP",
+          "hits": 1
+        }
+      ],
+      "started": null,
+      "ended": "2026-11-29T07:51:23.447Z",
+      "isAggregate": false,
+      "cities": [
+        {
+          "city": "Monrovia",
+          "count": 16,
           "slug": "monrovia"
         }
       ],
