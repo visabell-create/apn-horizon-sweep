@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T16:45:42.920Z",
+  "builtAt": "2026-11-29T23:00:57.851Z",
   "cursor": {
     "donePages": [
       "8448-003",
@@ -1506,8 +1506,10 @@
       "8518-009",
       "8518-010",
       "8518-011",
+      "8518-012",
       "8518-013",
       "8518-014",
+      "8518-015",
       "8518-018",
       "8518-020",
       "8518-021",
@@ -1526,20 +1528,6 @@
       "8518-043"
     ],
     "horizonQueue": [
-      {
-        "book": 8518,
-        "page": 15,
-        "hits": 1,
-        "firstValidParcel": 40,
-        "key": "8518-015"
-      },
-      {
-        "book": 8518,
-        "page": 16,
-        "hits": 1,
-        "firstValidParcel": 1,
-        "key": "8518-016"
-      },
       {
         "book": 8518,
         "page": 17,
@@ -1618,7 +1606,7 @@
         "key": "8518-037"
       }
     ],
-    "nextCursor": "8518-012-028",
+    "nextCursor": "8518-016-017",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -11827,6 +11815,20 @@
         "to": "8518-012-001",
         "reason": "SOFT_JUMP",
         "hits": 1
+      },
+      {
+        "at": "8518-012-040",
+        "streak": 12,
+        "to": "8518-015-040",
+        "reason": "SOFT_JUMP",
+        "hits": 1
+      },
+      {
+        "at": "8518-015-055",
+        "streak": 12,
+        "to": "8518-016-001",
+        "reason": "SOFT_JUMP",
+        "hits": 1
       }
     ],
     "completedRuns": [
@@ -13137,14 +13139,15 @@
       "RUN-1305",
       "RUN-1306",
       "RUN-1307",
-      "RUN-1308"
+      "RUN-1308",
+      "RUN-1309"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1308-2026-11-29-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1309-2026-11-29-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2026-11-29T16:45:32.028Z",
+    "lastAlwaysOnAt": "2026-11-29T23:00:47.779Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -14442,9 +14445,10 @@
     "validCountRUN1305": 21,
     "validCountRUN1306": 19,
     "validCountRUN1307": 16,
-    "validCountRUN1308": 22
+    "validCountRUN1308": 22,
+    "validCountRUN1309": 19
   },
-  "leftOffMarkdown": "# LEFT OFF — agent coordination log\n\n**Updated:** 2026-11-29T16:45:32.037Z (always-on cycle RUN-1308)\n\n## Global cursor (serial chain)\n\n**Authoritative next shared cursor:** `8518-012-028`\n\n- Last cycle: **RUN-1308** — valids **22**, checks **45**, stop `SESSION_CAP_KEEP_GOING`\n- Algorithm: perpetual-horizon-v1 (Node HTTPS always-on)\n- See `state/cursor.json` for donePages + horizonQueue\n",
+  "leftOffMarkdown": "# LEFT OFF — agent coordination log\n\n**Updated:** 2026-11-29T23:00:47.789Z (always-on cycle RUN-1309)\n\n## Global cursor (serial chain)\n\n**Authoritative next shared cursor:** `8518-016-017`\n\n- Last cycle: **RUN-1309** — valids **19**, checks **45**, stop `SESSION_CAP_KEEP_GOING`\n- Algorithm: perpetual-horizon-v1 (Node HTTPS always-on)\n- See `state/cursor.json` for donePages + horizonQueue\n",
   "statusNotes": [
     {
       "id": "CURSOR-RECONCILE.md",
