@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-11-29T23:00:57.851Z",
-  "runCount": 1341,
-  "propertyRowCount": 34482,
-  "uniqueAinCount": 34380,
-  "propertyWithCoordsCount": 31170,
-  "nextCursor": "8518-016-017",
-  "donePageCount": 1524,
+  "builtAt": "2026-11-30T04:07:15.630Z",
+  "runCount": 1342,
+  "propertyRowCount": 34501,
+  "uniqueAinCount": 34399,
+  "propertyWithCoordsCount": 31189,
+  "nextCursor": "8518-019-028",
+  "donePageCount": 1526,
   "jumps": [
     {
       "at": "8448-021-073",
@@ -10226,6 +10226,20 @@
       "to": "8518-016-001",
       "reason": "SOFT_JUMP",
       "hits": 1
+    },
+    {
+      "at": "8518-016-029",
+      "streak": 12,
+      "to": "8518-017-001",
+      "reason": "SOFT_JUMP",
+      "hits": 1
+    },
+    {
+      "at": "8518-017-030",
+      "streak": 12,
+      "to": "8518-019-026",
+      "reason": "SOFT_JUMP",
+      "hits": 1
     }
   ],
   "cities": [
@@ -10239,8 +10253,8 @@
     {
       "city": "Monrovia",
       "slug": "monrovia",
-      "propertyRowCount": 8246,
-      "uniqueAinCount": 8246,
+      "propertyRowCount": 8265,
+      "uniqueAinCount": 8265,
       "areas": []
     },
     {
@@ -56881,6 +56895,45 @@
       ],
       "started": null,
       "ended": "2026-11-29T23:00:47.779Z",
+      "isAggregate": false,
+      "cities": [
+        {
+          "city": "Monrovia",
+          "count": 19,
+          "slug": "monrovia"
+        }
+      ],
+      "primaryCity": "Monrovia"
+    },
+    {
+      "id": "RUN-1310-2026-11-30-horizon",
+      "title": "RUN-1310 — perpetual horizon v1 (always-on)",
+      "stream": "serial",
+      "date": "2026-11-30",
+      "validCount": 19,
+      "checks": 45,
+      "start": "2026-11-30T04:06:34.265Z",
+      "end": "8518-019-027",
+      "nextCursor": "8518-019-028",
+      "stop": "SESSION_CAP_KEEP_GOING",
+      "jumps": [
+        {
+          "at": "8518-016-029",
+          "streak": 12,
+          "to": "8518-017-001",
+          "reason": "SOFT_JUMP",
+          "hits": 1
+        },
+        {
+          "at": "8518-017-030",
+          "streak": 12,
+          "to": "8518-019-026",
+          "reason": "SOFT_JUMP",
+          "hits": 1
+        }
+      ],
+      "started": null,
+      "ended": "2026-11-30T04:07:04.812Z",
       "isAggregate": false,
       "cities": [
         {
