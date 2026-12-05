@@ -1536,7 +1536,8 @@
         "8518-041",
         "8518-042",
         "8518-043",
-        "8519-001"
+        "8519-001",
+        "8519-009"
     ],
     "horizonQueue": [
         {
@@ -1545,6 +1546,13 @@
             "hits": 3,
             "firstValidParcel": 1,
             "key": "8519-015"
+        },
+        {
+            "book": 8519,
+            "page": 21,
+            "hits": 3,
+            "firstValidParcel": 1,
+            "key": "8519-021"
         },
         {
             "book": 8519,
@@ -1611,6 +1619,27 @@
         },
         {
             "book": 8519,
+            "page": 18,
+            "hits": 2,
+            "firstValidParcel": 20,
+            "key": "8519-018"
+        },
+        {
+            "book": 8519,
+            "page": 19,
+            "hits": 2,
+            "firstValidParcel": 26,
+            "key": "8519-019"
+        },
+        {
+            "book": 8519,
+            "page": 22,
+            "hits": 2,
+            "firstValidParcel": 20,
+            "key": "8519-022"
+        },
+        {
+            "book": 8519,
             "page": 3,
             "hits": 1,
             "firstValidParcel": 1,
@@ -1643,9 +1672,30 @@
             "hits": 1,
             "firstValidParcel": 1,
             "key": "8519-012"
+        },
+        {
+            "book": 8519,
+            "page": 20,
+            "hits": 1,
+            "firstValidParcel": 2,
+            "key": "8519-020"
+        },
+        {
+            "book": 8519,
+            "page": 23,
+            "hits": 1,
+            "firstValidParcel": 1,
+            "key": "8519-023"
+        },
+        {
+            "book": 8519,
+            "page": 24,
+            "hits": 1,
+            "firstValidParcel": 20,
+            "key": "8519-024"
         }
     ],
-    "nextCursor": "8519-009-033",
+    "nextCursor": "8519-025-033",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -11958,6 +12008,13 @@
             "to": "8519-009-001",
             "reason": "SOFT_JUMP",
             "hits": 3
+        },
+        {
+            "at": "8519-009-045",
+            "streak": 12,
+            "to": "8519-025-001",
+            "reason": "SOFT_JUMP",
+            "hits": 4
         }
     ],
     "completedRuns": [
@@ -13278,14 +13335,15 @@
         "RUN-1315",
         "RUN-1316",
         "RUN-1317",
-        "RUN-1318"
+        "RUN-1318",
+        "RUN-1319"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1318-2026-12-05-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1319-2026-12-05-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2026-12-05T03:22:13.021Z",
+    "lastAlwaysOnAt": "2026-12-05T12:26:50.448Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -14593,5 +14651,6 @@
     "validCountRUN1315": 24,
     "validCountRUN1316": 15,
     "validCountRUN1317": 14,
-    "validCountRUN1318": 29
+    "validCountRUN1318": 29,
+    "validCountRUN1319": 32
 }
