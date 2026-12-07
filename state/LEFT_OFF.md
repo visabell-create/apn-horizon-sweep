@@ -1,11 +1,11 @@
 # LEFT OFF — agent coordination log
 
-**Updated:** 2026-12-07T10:18:51.029Z (always-on cycle RUN-1325)
+**Updated:** 2026-12-07T23:59:12.908Z (always-on cycle RUN-1326)
 
 ## Global cursor (serial chain)
 
-**Authoritative next shared cursor:** `8519-031-004`
+**Authoritative next shared cursor:** `8519-031-049`
 
-- Last cycle: **RUN-1325** — valids **23**, checks **45**, stop `SESSION_CAP_KEEP_GOING`
+- Last cycle: **RUN-1326** — valids **28**, checks **45**, stop `SESSION_CAP_KEEP_GOING`
 - Algorithm: perpetual-horizon-v1 (Node HTTPS always-on)
 - See `state/cursor.json` for donePages + horizonQueue
