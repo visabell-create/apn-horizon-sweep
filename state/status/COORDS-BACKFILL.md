@@ -1,14 +1,14 @@
 # COORDS BACKFILL
 
-**Updated:** 2026-12-12T11:21:19.314Z
+**Updated:** 2026-12-13T03:08:15.575Z
 **Mode:** batch-120
 
 ## Coverage (unique archive AINs)
 
 | Metric | Count |
 |---|---:|
-| Unique AINs | 34966 |
-| With coords | 31659 |
+| Unique AINs | 34987 |
+| With coords | 31680 |
 | Permanent miss (no lat/lon on parcel) | 3307 |
 | Transient / retry later | 0 |
 | Not yet fetched | 0 |
