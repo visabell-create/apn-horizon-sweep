@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-12-15T05:30:00.921Z",
-  "runCount": 1370,
+  "builtAt": "2026-12-16T01:31:18.951Z",
+  "runCount": 1371,
   "propertyRowCount": 35158,
   "uniqueAinCount": 35056,
   "propertyWithCoordsCount": 31820,
-  "nextCursor": "8519-027-047",
-  "donePageCount": 1558,
+  "nextCursor": "8519-004-008",
+  "donePageCount": 1561,
   "jumps": [
     {
       "at": "8448-021-073",
@@ -10463,6 +10463,27 @@
       "to": "8519-027-001",
       "reason": "SOFT_JUMP",
       "hits": 2
+    },
+    {
+      "at": "8519-027-059",
+      "streak": 12,
+      "to": "8519-028-020",
+      "reason": "SOFT_JUMP",
+      "hits": 2
+    },
+    {
+      "at": "8519-028-032",
+      "streak": 12,
+      "to": "8519-003-001",
+      "reason": "SOFT_JUMP",
+      "hits": 1
+    },
+    {
+      "at": "8519-003-013",
+      "streak": 12,
+      "to": "8519-004-002",
+      "reason": "SOFT_JUMP",
+      "hits": 1
     }
   ],
   "cities": [
@@ -58147,6 +58168,46 @@
         }
       ],
       "primaryCity": "Monrovia"
+    },
+    {
+      "id": "RUN-1339-2026-12-16-horizon",
+      "title": "RUN-1339 — perpetual horizon v1 (always-on)",
+      "stream": "serial",
+      "date": "2026-12-16",
+      "validCount": 0,
+      "checks": 45,
+      "start": "2026-12-16T01:29:33.104Z",
+      "end": "8519-004-007",
+      "nextCursor": "8519-004-008",
+      "stop": "SESSION_CAP_KEEP_GOING",
+      "jumps": [
+        {
+          "at": "8519-027-059",
+          "streak": 12,
+          "to": "8519-028-020",
+          "reason": "SOFT_JUMP",
+          "hits": 2
+        },
+        {
+          "at": "8519-028-032",
+          "streak": 12,
+          "to": "8519-003-001",
+          "reason": "SOFT_JUMP",
+          "hits": 1
+        },
+        {
+          "at": "8519-003-013",
+          "streak": 12,
+          "to": "8519-004-002",
+          "reason": "SOFT_JUMP",
+          "hits": 1
+        }
+      ],
+      "started": null,
+      "ended": "2026-12-16T01:31:10.146Z",
+      "isAggregate": false,
+      "cities": [],
+      "primaryCity": "Unlabeled situs"
     },
     {
       "id": "RUN-A01-8448-043",
