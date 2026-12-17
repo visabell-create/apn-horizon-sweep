@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T15:40:36.771Z",
+  "builtAt": "2026-12-17T20:21:25.447Z",
   "cursor": {
     "donePages": [
       "8448-003",
@@ -1561,6 +1561,7 @@
       "8519-021",
       "8519-022",
       "8519-023",
+      "8519-024",
       "8519-025",
       "8519-026",
       "8519-027",
@@ -1568,10 +1569,117 @@
       "8519-029",
       "8519-030",
       "8519-031",
-      "8519-032"
+      "8519-032",
+      "8520-001"
     ],
-    "horizonQueue": [],
-    "nextCursor": "8519-024-052",
+    "horizonQueue": [
+      {
+        "book": 8520,
+        "page": 15,
+        "hits": 3,
+        "firstValidParcel": 1,
+        "key": "8520-015"
+      },
+      {
+        "book": 8520,
+        "page": 3,
+        "hits": 2,
+        "firstValidParcel": 20,
+        "key": "8520-003"
+      },
+      {
+        "book": 8520,
+        "page": 7,
+        "hits": 2,
+        "firstValidParcel": 20,
+        "key": "8520-007"
+      },
+      {
+        "book": 8520,
+        "page": 9,
+        "hits": 2,
+        "firstValidParcel": 20,
+        "key": "8520-009"
+      },
+      {
+        "book": 8520,
+        "page": 10,
+        "hits": 2,
+        "firstValidParcel": 1,
+        "key": "8520-010"
+      },
+      {
+        "book": 8520,
+        "page": 13,
+        "hits": 2,
+        "firstValidParcel": 20,
+        "key": "8520-013"
+      },
+      {
+        "book": 8520,
+        "page": 14,
+        "hits": 2,
+        "firstValidParcel": 1,
+        "key": "8520-014"
+      },
+      {
+        "book": 8520,
+        "page": 2,
+        "hits": 1,
+        "firstValidParcel": 1,
+        "key": "8520-002"
+      },
+      {
+        "book": 8520,
+        "page": 4,
+        "hits": 1,
+        "firstValidParcel": 1,
+        "key": "8520-004"
+      },
+      {
+        "book": 8520,
+        "page": 5,
+        "hits": 1,
+        "firstValidParcel": 1,
+        "key": "8520-005"
+      },
+      {
+        "book": 8520,
+        "page": 6,
+        "hits": 1,
+        "firstValidParcel": 1,
+        "key": "8520-006"
+      },
+      {
+        "book": 8520,
+        "page": 8,
+        "hits": 1,
+        "firstValidParcel": 3,
+        "key": "8520-008"
+      },
+      {
+        "book": 8520,
+        "page": 12,
+        "hits": 1,
+        "firstValidParcel": 1,
+        "key": "8520-012"
+      },
+      {
+        "book": 8520,
+        "page": 16,
+        "hits": 1,
+        "firstValidParcel": 1,
+        "key": "8520-016"
+      },
+      {
+        "book": 8520,
+        "page": 17,
+        "hits": 1,
+        "firstValidParcel": 3,
+        "key": "8520-017"
+      }
+    ],
+    "nextCursor": "8520-011-002",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -12094,6 +12202,19 @@
         "to": "8519-024-020",
         "reason": "SOFT_JUMP",
         "hits": 1
+      },
+      {
+        "at": "8519-024-072",
+        "streak": 20,
+        "to": "8520-001-001",
+        "reason": "MAPBOOK_ROLLOVER"
+      },
+      {
+        "at": "8520-001-023",
+        "streak": 12,
+        "to": "8520-011-001",
+        "reason": "SOFT_JUMP",
+        "hits": 3
       }
     ],
     "completedRuns": [
@@ -13440,14 +13561,15 @@
       "RUN-1341",
       "RUN-1342",
       "RUN-1343",
-      "RUN-1344"
+      "RUN-1344",
+      "RUN-1345"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1344-2026-12-17-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1345-2026-12-17-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2026-12-17T15:40:27.654Z",
+    "lastAlwaysOnAt": "2026-12-17T20:21:14.403Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -14781,9 +14903,10 @@
     "validCountRUN1341": 14,
     "validCountRUN1342": 20,
     "validCountRUN1343": 19,
-    "validCountRUN1344": 11
+    "validCountRUN1344": 11,
+    "validCountRUN1345": 10
   },
-  "leftOffMarkdown": "# LEFT OFF — agent coordination log\n\n**Updated:** 2026-12-17T15:40:27.661Z (always-on cycle RUN-1344)\n\n## Global cursor (serial chain)\n\n**Authoritative next shared cursor:** `8519-024-052`\n\n- Last cycle: **RUN-1344** — valids **11**, checks **45**, stop `SESSION_CAP_KEEP_GOING`\n- Algorithm: perpetual-horizon-v1 (Node HTTPS always-on)\n- See `state/cursor.json` for donePages + horizonQueue\n",
+  "leftOffMarkdown": "# LEFT OFF — agent coordination log\n\n**Updated:** 2026-12-17T20:21:14.412Z (always-on cycle RUN-1345)\n\n## Global cursor (serial chain)\n\n**Authoritative next shared cursor:** `8520-011-002`\n\n- Last cycle: **RUN-1345** — valids **10**, checks **45**, stop `SESSION_CAP_KEEP_GOING`\n- Algorithm: perpetual-horizon-v1 (Node HTTPS always-on)\n- See `state/cursor.json` for donePages + horizonQueue\n",
   "statusNotes": [
     {
       "id": "CURSOR-RECONCILE.md",
