@@ -1577,25 +1577,13 @@
         "8520-013",
         "8520-014",
         "8520-015",
+        "8520-018",
+        "8520-019",
         "8520-020",
         "8520-023",
         "8520-027"
     ],
     "horizonQueue": [
-        {
-            "book": 8520,
-            "page": 19,
-            "hits": 2,
-            "firstValidParcel": 20,
-            "key": "8520-019"
-        },
-        {
-            "book": 8520,
-            "page": 24,
-            "hits": 2,
-            "firstValidParcel": 1,
-            "key": "8520-024"
-        },
         {
             "book": 8520,
             "page": 26,
@@ -1674,7 +1662,7 @@
             "key": "8520-022"
         }
     ],
-    "nextCursor": "8520-018-038",
+    "nextCursor": "8520-024-011",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -12287,6 +12275,20 @@
             "to": "8520-018-020",
             "reason": "SOFT_JUMP",
             "hits": 2
+        },
+        {
+            "at": "8520-018-050",
+            "streak": 12,
+            "to": "8520-019-020",
+            "reason": "SOFT_JUMP",
+            "hits": 2
+        },
+        {
+            "at": "8520-019-041",
+            "streak": 12,
+            "to": "8520-024-001",
+            "reason": "SOFT_JUMP",
+            "hits": 2
         }
     ],
     "completedRuns": [
@@ -13643,14 +13645,15 @@
         "RUN-1351",
         "RUN-1352",
         "RUN-1353",
-        "RUN-1354"
+        "RUN-1354",
+        "RUN-1355"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1354-2026-12-19-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1355-2026-12-19-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2026-12-19T16:35:56.731Z",
+    "lastAlwaysOnAt": "2026-12-19T20:05:07.429Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -14994,5 +14997,6 @@
     "validCountRUN1351": 30,
     "validCountRUN1352": 18,
     "validCountRUN1353": 19,
-    "validCountRUN1354": 21
+    "validCountRUN1354": 21,
+    "validCountRUN1355": 17
 }
