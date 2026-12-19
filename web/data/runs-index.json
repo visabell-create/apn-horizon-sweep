@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-12-18T20:48:03.236Z",
-  "runCount": 1382,
-  "propertyRowCount": 35371,
-  "uniqueAinCount": 35269,
-  "propertyWithCoordsCount": 32026,
-  "nextCursor": "8520-007-021",
-  "donePageCount": 1575,
+  "builtAt": "2026-12-19T00:08:21.518Z",
+  "runCount": 1383,
+  "propertyRowCount": 35401,
+  "uniqueAinCount": 35299,
+  "propertyWithCoordsCount": 32056,
+  "nextCursor": "8520-009-034",
+  "donePageCount": 1576,
   "jumps": [
     {
       "at": "8448-021-073",
@@ -10581,6 +10581,13 @@
       "to": "8520-007-020",
       "reason": "SOFT_JUMP",
       "hits": 2
+    },
+    {
+      "at": "8520-007-051",
+      "streak": 12,
+      "to": "8520-009-020",
+      "reason": "SOFT_JUMP",
+      "hits": 2
     }
   ],
   "cities": [
@@ -10594,8 +10601,8 @@
     {
       "city": "Monrovia",
       "slug": "monrovia",
-      "propertyRowCount": 9096,
-      "uniqueAinCount": 9096,
+      "propertyRowCount": 9126,
+      "uniqueAinCount": 9126,
       "areas": []
     },
     {
@@ -58699,6 +58706,38 @@
           "city": "Unlabeled situs",
           "count": 5,
           "slug": "unlabeled-situs"
+        }
+      ],
+      "primaryCity": "Monrovia"
+    },
+    {
+      "id": "RUN-1351-2026-12-19-horizon",
+      "title": "RUN-1351 — perpetual horizon v1 (always-on)",
+      "stream": "serial",
+      "date": "2026-12-19",
+      "validCount": 30,
+      "checks": 45,
+      "start": "2026-12-19T00:07:37.941Z",
+      "end": "8520-009-033",
+      "nextCursor": "8520-009-034",
+      "stop": "SESSION_CAP_KEEP_GOING",
+      "jumps": [
+        {
+          "at": "8520-007-051",
+          "streak": 12,
+          "to": "8520-009-020",
+          "reason": "SOFT_JUMP",
+          "hits": 2
+        }
+      ],
+      "started": null,
+      "ended": "2026-12-19T00:08:10.020Z",
+      "isAggregate": false,
+      "cities": [
+        {
+          "city": "Monrovia",
+          "count": 30,
+          "slug": "monrovia"
         }
       ],
       "primaryCity": "Monrovia"
