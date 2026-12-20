@@ -1575,9 +1575,11 @@
         "8520-005",
         "8520-006",
         "8520-007",
+        "8520-008",
         "8520-009",
         "8520-010",
         "8520-011",
+        "8520-012",
         "8520-013",
         "8520-014",
         "8520-015",
@@ -1590,20 +1592,6 @@
         "8520-027"
     ],
     "horizonQueue": [
-        {
-            "book": 8520,
-            "page": 12,
-            "hits": 1,
-            "firstValidParcel": 1,
-            "key": "8520-012"
-        },
-        {
-            "book": 8520,
-            "page": 16,
-            "hits": 1,
-            "firstValidParcel": 1,
-            "key": "8520-016"
-        },
         {
             "book": 8520,
             "page": 17,
@@ -1626,7 +1614,7 @@
             "key": "8520-022"
         }
     ],
-    "nextCursor": "8520-008-008",
+    "nextCursor": "8520-016-003",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -12295,6 +12283,20 @@
             "to": "8520-008-003",
             "reason": "SOFT_JUMP",
             "hits": 1
+        },
+        {
+            "at": "8520-008-023",
+            "streak": 12,
+            "to": "8520-012-001",
+            "reason": "SOFT_JUMP",
+            "hits": 1
+        },
+        {
+            "at": "8520-012-027",
+            "streak": 12,
+            "to": "8520-016-001",
+            "reason": "SOFT_JUMP",
+            "hits": 1
         }
     ],
     "completedRuns": [
@@ -13656,14 +13658,15 @@
         "RUN-1356",
         "RUN-1357",
         "RUN-1358",
-        "RUN-1359"
+        "RUN-1359",
+        "RUN-1360"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1359-2026-12-20-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1360-2026-12-20-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2026-12-20T15:04:18.778Z",
+    "lastAlwaysOnAt": "2026-12-20T19:28:57.503Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -15012,5 +15015,6 @@
     "validCountRUN1356": 31,
     "validCountRUN1357": 16,
     "validCountRUN1358": 18,
-    "validCountRUN1359": 16
+    "validCountRUN1359": 16,
+    "validCountRUN1360": 17
 }
