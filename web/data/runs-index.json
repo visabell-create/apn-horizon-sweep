@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-12-23T07:40:18.071Z",
-  "runCount": 1402,
-  "propertyRowCount": 35883,
-  "uniqueAinCount": 35781,
-  "propertyWithCoordsCount": 32485,
-  "nextCursor": "8521-009-051",
-  "donePageCount": 1598,
+  "builtAt": "2026-12-23T15:33:59.544Z",
+  "runCount": 1403,
+  "propertyRowCount": 35915,
+  "uniqueAinCount": 35813,
+  "propertyWithCoordsCount": 32509,
+  "nextCursor": "8521-006-027",
+  "donePageCount": 1599,
   "jumps": [
     {
       "at": "8448-021-073",
@@ -10741,6 +10741,13 @@
       "to": "8521-009-001",
       "reason": "SOFT_JUMP",
       "hits": 5
+    },
+    {
+      "at": "8521-009-069",
+      "streak": 12,
+      "to": "8521-006-001",
+      "reason": "SOFT_JUMP",
+      "hits": 4
     }
   ],
   "cities": [
@@ -10761,8 +10768,8 @@
     {
       "city": "Unlabeled situs",
       "slug": "unlabeled-situs",
-      "propertyRowCount": 3411,
-      "uniqueAinCount": 3372,
+      "propertyRowCount": 3415,
+      "uniqueAinCount": 3376,
       "areas": []
     },
     {
@@ -10815,8 +10822,8 @@
     {
       "city": "Duarte",
       "slug": "duarte",
-      "propertyRowCount": 306,
-      "uniqueAinCount": 306,
+      "propertyRowCount": 334,
+      "uniqueAinCount": 334,
       "areas": []
     },
     {
@@ -59571,6 +59578,43 @@
           "city": "Duarte",
           "count": 43,
           "slug": "duarte"
+        }
+      ],
+      "primaryCity": "Duarte"
+    },
+    {
+      "id": "RUN-1371-2026-12-23-horizon",
+      "title": "RUN-1371 — perpetual horizon v1 (always-on)",
+      "stream": "serial",
+      "date": "2026-12-23",
+      "validCount": 32,
+      "checks": 45,
+      "start": "2026-12-23T15:32:12.385Z",
+      "end": "8521-006-026",
+      "nextCursor": "8521-006-027",
+      "stop": "SESSION_CAP_KEEP_GOING",
+      "jumps": [
+        {
+          "at": "8521-009-069",
+          "streak": 12,
+          "to": "8521-006-001",
+          "reason": "SOFT_JUMP",
+          "hits": 4
+        }
+      ],
+      "started": null,
+      "ended": "2026-12-23T15:33:48.079Z",
+      "isAggregate": false,
+      "cities": [
+        {
+          "city": "Duarte",
+          "count": 28,
+          "slug": "duarte"
+        },
+        {
+          "city": "Unlabeled situs",
+          "count": 4,
+          "slug": "unlabeled-situs"
         }
       ],
       "primaryCity": "Duarte"
