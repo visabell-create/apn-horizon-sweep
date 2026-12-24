@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-24T01:43:36.758Z",
+  "builtAt": "2026-12-24T08:22:26.028Z",
   "cursor": {
     "donePages": [
       "8448-003",
@@ -1634,7 +1634,7 @@
         "key": "8521-010"
       }
     ],
-    "nextCursor": "8521-011-004",
+    "nextCursor": "8521-011-049",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -13768,14 +13768,15 @@
       "RUN-1370",
       "RUN-1371",
       "RUN-1372",
-      "RUN-1373"
+      "RUN-1373",
+      "RUN-1374"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1373-2026-12-24-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1374-2026-12-24-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2026-12-24T01:43:29.227Z",
+    "lastAlwaysOnAt": "2026-12-24T08:22:15.474Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -15138,9 +15139,10 @@
     "validCountRUN1370": 43,
     "validCountRUN1371": 32,
     "validCountRUN1372": 31,
-    "validCountRUN1373": 32
+    "validCountRUN1373": 32,
+    "validCountRUN1374": 38
   },
-  "leftOffMarkdown": "# LEFT OFF — agent coordination log\n\n**Updated:** 2026-12-24T01:43:29.234Z (always-on cycle RUN-1373)\n\n## Global cursor (serial chain)\n\n**Authoritative next shared cursor:** `8521-011-004`\n\n- Last cycle: **RUN-1373** — valids **32**, checks **45**, stop `SESSION_CAP_KEEP_GOING`\n- Algorithm: perpetual-horizon-v1 (Node HTTPS always-on)\n- See `state/cursor.json` for donePages + horizonQueue\n",
+  "leftOffMarkdown": "# LEFT OFF — agent coordination log\n\n**Updated:** 2026-12-24T08:22:15.482Z (always-on cycle RUN-1374)\n\n## Global cursor (serial chain)\n\n**Authoritative next shared cursor:** `8521-011-049`\n\n- Last cycle: **RUN-1374** — valids **38**, checks **45**, stop `SESSION_CAP_KEEP_GOING`\n- Algorithm: perpetual-horizon-v1 (Node HTTPS always-on)\n- See `state/cursor.json` for donePages + horizonQueue\n",
   "statusNotes": [
     {
       "id": "CURSOR-RECONCILE.md",
