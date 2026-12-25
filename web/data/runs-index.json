@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-12-24T21:04:37.078Z",
-  "runCount": 1408,
-  "propertyRowCount": 36077,
-  "uniqueAinCount": 35975,
-  "propertyWithCoordsCount": 32656,
-  "nextCursor": "8521-005-019",
-  "donePageCount": 1603,
+  "builtAt": "2026-12-25T01:34:12.914Z",
+  "runCount": 1409,
+  "propertyRowCount": 36109,
+  "uniqueAinCount": 36007,
+  "propertyWithCoordsCount": 32688,
+  "nextCursor": "8521-008-042",
+  "donePageCount": 1604,
   "jumps": [
     {
       "at": "8448-021-073",
@@ -10776,6 +10776,13 @@
       "to": "8521-005-001",
       "reason": "SOFT_JUMP",
       "hits": 3
+    },
+    {
+      "at": "8521-005-041",
+      "streak": 12,
+      "to": "8521-008-020",
+      "reason": "SOFT_JUMP",
+      "hits": 3
     }
   ],
   "cities": [
@@ -10843,8 +10850,8 @@
     {
       "city": "Duarte",
       "slug": "duarte",
-      "propertyRowCount": 489,
-      "uniqueAinCount": 489,
+      "propertyRowCount": 521,
+      "uniqueAinCount": 521,
       "areas": []
     },
     {
@@ -59815,6 +59822,38 @@
           "city": "Unlabeled situs",
           "count": 1,
           "slug": "unlabeled-situs"
+        }
+      ],
+      "primaryCity": "Duarte"
+    },
+    {
+      "id": "RUN-1377-2026-12-25-horizon",
+      "title": "RUN-1377 — perpetual horizon v1 (always-on)",
+      "stream": "serial",
+      "date": "2026-12-25",
+      "validCount": 32,
+      "checks": 45,
+      "start": "2026-12-25T01:32:42.670Z",
+      "end": "8521-008-041",
+      "nextCursor": "8521-008-042",
+      "stop": "SESSION_CAP_KEEP_GOING",
+      "jumps": [
+        {
+          "at": "8521-005-041",
+          "streak": 12,
+          "to": "8521-008-020",
+          "reason": "SOFT_JUMP",
+          "hits": 3
+        }
+      ],
+      "started": null,
+      "ended": "2026-12-25T01:34:01.656Z",
+      "isAggregate": false,
+      "cities": [
+        {
+          "city": "Duarte",
+          "count": 32,
+          "slug": "duarte"
         }
       ],
       "primaryCity": "Duarte"

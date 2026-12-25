@@ -1,20 +1,20 @@
 # COORDS BACKFILL
 
-**Updated:** 2026-12-24T21:04:34.771Z
+**Updated:** 2026-12-25T01:34:09.300Z
 **Mode:** batch-120
 
 ## Coverage (unique archive AINs)
 
 | Metric | Count |
 |---|---:|
-| Unique AINs | 35975 |
-| With coords | 32585 |
+| Unique AINs | 36007 |
+| With coords | 32617 |
 | Permanent miss (no lat/lon on parcel) | 3390 |
 | Transient / retry later | 0 |
 | Not yet fetched | 0 |
 
 ## Last pass
 
-fetched_ok=0 no_coords=1 fail=0 blocked=0 remaining_pending=0
+fetched_ok=0 no_coords=0 fail=0 blocked=0 remaining_pending=0
 
 Stop: `state/COORDS_BACKFILL_STOP` or `.scripts\backfill-coords.ps1 -Stop`
