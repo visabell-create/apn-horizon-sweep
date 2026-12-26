@@ -1606,10 +1606,117 @@
         "8521-010",
         "8521-011",
         "8521-012",
-        "8522-001"
+        "8522-001",
+        "8523-001"
     ],
-    "horizonQueue": [],
-    "nextCursor": "8523-001-025",
+    "horizonQueue": [
+        {
+            "book": 8523,
+            "page": 2,
+            "hits": 3,
+            "firstValidParcel": 20,
+            "key": "8523-002"
+        },
+        {
+            "book": 8523,
+            "page": 5,
+            "hits": 3,
+            "firstValidParcel": 1,
+            "key": "8523-005"
+        },
+        {
+            "book": 8523,
+            "page": 7,
+            "hits": 3,
+            "firstValidParcel": 1,
+            "key": "8523-007"
+        },
+        {
+            "book": 8523,
+            "page": 11,
+            "hits": 3,
+            "firstValidParcel": 1,
+            "key": "8523-011"
+        },
+        {
+            "book": 8523,
+            "page": 15,
+            "hits": 3,
+            "firstValidParcel": 1,
+            "key": "8523-015"
+        },
+        {
+            "book": 8523,
+            "page": 17,
+            "hits": 3,
+            "firstValidParcel": 1,
+            "key": "8523-017"
+        },
+        {
+            "book": 8523,
+            "page": 8,
+            "hits": 2,
+            "firstValidParcel": 20,
+            "key": "8523-008"
+        },
+        {
+            "book": 8523,
+            "page": 12,
+            "hits": 2,
+            "firstValidParcel": 1,
+            "key": "8523-012"
+        },
+        {
+            "book": 8523,
+            "page": 13,
+            "hits": 2,
+            "firstValidParcel": 1,
+            "key": "8523-013"
+        },
+        {
+            "book": 8523,
+            "page": 3,
+            "hits": 1,
+            "firstValidParcel": 1,
+            "key": "8523-003"
+        },
+        {
+            "book": 8523,
+            "page": 4,
+            "hits": 1,
+            "firstValidParcel": 1,
+            "key": "8523-004"
+        },
+        {
+            "book": 8523,
+            "page": 6,
+            "hits": 1,
+            "firstValidParcel": 1,
+            "key": "8523-006"
+        },
+        {
+            "book": 8523,
+            "page": 9,
+            "hits": 1,
+            "firstValidParcel": 1,
+            "key": "8523-009"
+        },
+        {
+            "book": 8523,
+            "page": 10,
+            "hits": 1,
+            "firstValidParcel": 1,
+            "key": "8523-010"
+        },
+        {
+            "book": 8523,
+            "page": 14,
+            "hits": 1,
+            "firstValidParcel": 1,
+            "key": "8523-014"
+        }
+    ],
+    "nextCursor": "8523-016-047",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -12408,6 +12515,13 @@
             "streak": 20,
             "to": "8523-001-001",
             "reason": "MAPBOOK_ROLLOVER"
+        },
+        {
+            "at": "8523-001-042",
+            "streak": 12,
+            "to": "8523-016-020",
+            "reason": "SOFT_JUMP",
+            "hits": 4
         }
     ],
     "completedRuns": [
@@ -13790,14 +13904,15 @@
         "RUN-1377",
         "RUN-1378",
         "RUN-1379",
-        "RUN-1380"
+        "RUN-1380",
+        "RUN-1381"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1380-2026-12-25-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1381-2026-12-26-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2026-12-25T21:31:03.543Z",
+    "lastAlwaysOnAt": "2026-12-26T01:31:01.916Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -15167,5 +15282,6 @@
     "validCountRUN1377": 32,
     "validCountRUN1378": 30,
     "validCountRUN1379": 13,
-    "validCountRUN1380": 22
+    "validCountRUN1380": 22,
+    "validCountRUN1381": 30
 }
