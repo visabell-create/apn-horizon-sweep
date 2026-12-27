@@ -1,9 +1,9 @@
-# ALWAYS-ON cycle — RUN-1385
+# ALWAYS-ON cycle — RUN-1386
 
-- **When:** 2026-12-26T22:57:59.561Z
-- **nextCursor:** 8523-011-020
-- **valids:** 32
+- **When:** 2026-12-27T02:19:34.030Z
+- **nextCursor:** 8523-015-022
+- **valids:** 25
 - **checks:** 45
 - **stop:** SESSION_CAP_KEEP_GOING
-- **runDir:** `RUN-1385-2026-12-26-horizon`
+- **runDir:** `RUN-1386-2026-12-27-horizon`
 - **mode:** ci
