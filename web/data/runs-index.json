@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-12-27T09:15:40.625Z",
-  "runCount": 1419,
-  "propertyRowCount": 36383,
-  "uniqueAinCount": 36281,
-  "propertyWithCoordsCount": 32892,
-  "nextCursor": "8523-017-026",
-  "donePageCount": 1614,
+  "builtAt": "2026-12-27T16:31:55.768Z",
+  "runCount": 1420,
+  "propertyRowCount": 36402,
+  "uniqueAinCount": 36300,
+  "propertyWithCoordsCount": 32909,
+  "nextCursor": "8523-012-002",
+  "donePageCount": 1616,
   "jumps": [
     {
       "at": "8448-021-073",
@@ -10851,6 +10851,20 @@
       "to": "8523-017-001",
       "reason": "SOFT_JUMP",
       "hits": 3
+    },
+    {
+      "at": "8523-017-048",
+      "streak": 12,
+      "to": "8523-008-020",
+      "reason": "SOFT_JUMP",
+      "hits": 2
+    },
+    {
+      "at": "8523-008-040",
+      "streak": 12,
+      "to": "8523-012-001",
+      "reason": "SOFT_JUMP",
+      "hits": 2
     }
   ],
   "cities": [
@@ -10864,15 +10878,15 @@
     {
       "city": "Monrovia",
       "slug": "monrovia",
-      "propertyRowCount": 9441,
-      "uniqueAinCount": 9441,
+      "propertyRowCount": 9459,
+      "uniqueAinCount": 9459,
       "areas": []
     },
     {
       "city": "Unlabeled situs",
       "slug": "unlabeled-situs",
-      "propertyRowCount": 3495,
-      "uniqueAinCount": 3456,
+      "propertyRowCount": 3496,
+      "uniqueAinCount": 3457,
       "areas": []
     },
     {
@@ -60284,6 +60298,50 @@
         {
           "city": "Unlabeled situs",
           "count": 2,
+          "slug": "unlabeled-situs"
+        }
+      ],
+      "primaryCity": "Monrovia"
+    },
+    {
+      "id": "RUN-1388-2026-12-27-horizon",
+      "title": "RUN-1388 — perpetual horizon v1 (always-on)",
+      "stream": "serial",
+      "date": "2026-12-27",
+      "validCount": 19,
+      "checks": 45,
+      "start": "2026-12-27T16:29:25.424Z",
+      "end": "8523-012-001",
+      "nextCursor": "8523-012-002",
+      "stop": "SESSION_CAP_KEEP_GOING",
+      "jumps": [
+        {
+          "at": "8523-017-048",
+          "streak": 12,
+          "to": "8523-008-020",
+          "reason": "SOFT_JUMP",
+          "hits": 2
+        },
+        {
+          "at": "8523-008-040",
+          "streak": 12,
+          "to": "8523-012-001",
+          "reason": "SOFT_JUMP",
+          "hits": 2
+        }
+      ],
+      "started": null,
+      "ended": "2026-12-27T16:31:45.890Z",
+      "isAggregate": false,
+      "cities": [
+        {
+          "city": "Monrovia",
+          "count": 18,
+          "slug": "monrovia"
+        },
+        {
+          "city": "Unlabeled situs",
+          "count": 1,
           "slug": "unlabeled-situs"
         }
       ],
