@@ -1624,25 +1624,12 @@
         "8523-015",
         "8523-016",
         "8523-017",
+        "8523-018",
+        "8523-019",
         "8523-020"
     ],
-    "horizonQueue": [
-        {
-            "book": 8523,
-            "page": 19,
-            "hits": 1,
-            "firstValidParcel": 1,
-            "key": "8523-019"
-        },
-        {
-            "book": 8523,
-            "page": 21,
-            "hits": 1,
-            "firstValidParcel": 1,
-            "key": "8523-021"
-        }
-    ],
-    "nextCursor": "8523-018-011",
+    "horizonQueue": [],
+    "nextCursor": "8523-021-001",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -12567,6 +12554,20 @@
             "to": "8523-018-001",
             "reason": "SOFT_JUMP",
             "hits": 1
+        },
+        {
+            "at": "8523-018-032",
+            "streak": 12,
+            "to": "8523-019-001",
+            "reason": "SOFT_JUMP",
+            "hits": 1
+        },
+        {
+            "at": "8523-019-023",
+            "streak": 12,
+            "to": "8523-021-001",
+            "reason": "SOFT_JUMP",
+            "hits": 1
         }
     ],
     "completedRuns": [
@@ -13963,14 +13964,15 @@
         "RUN-1391",
         "RUN-1392",
         "RUN-1393",
-        "RUN-1394"
+        "RUN-1394",
+        "RUN-1395"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1394-2026-12-29-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1395-2026-12-29-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2026-12-29T09:55:14.609Z",
+    "lastAlwaysOnAt": "2026-12-29T17:48:18.393Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -15354,5 +15356,6 @@
     "validCountRUN1391": 19,
     "validCountRUN1392": 25,
     "validCountRUN1393": 19,
-    "validCountRUN1394": 18
+    "validCountRUN1394": 18,
+    "validCountRUN1395": 19
 }
