@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-12-29T17:48:26.124Z",
-  "runCount": 1427,
-  "propertyRowCount": 36563,
-  "uniqueAinCount": 36461,
-  "propertyWithCoordsCount": 33036,
-  "nextCursor": "8523-021-001",
-  "donePageCount": 1627,
+  "builtAt": "2026-12-29T23:13:49.285Z",
+  "runCount": 1428,
+  "propertyRowCount": 36567,
+  "uniqueAinCount": 36465,
+  "propertyWithCoordsCount": 33040,
+  "nextCursor": "8524-001-021",
+  "donePageCount": 1628,
   "jumps": [
     {
       "at": "8448-021-073",
@@ -10942,6 +10942,12 @@
       "to": "8523-021-001",
       "reason": "SOFT_JUMP",
       "hits": 1
+    },
+    {
+      "at": "8523-021-025",
+      "streak": 20,
+      "to": "8524-001-001",
+      "reason": "MAPBOOK_ROLLOVER"
     }
   ],
   "cities": [
@@ -10955,15 +10961,15 @@
     {
       "city": "Monrovia",
       "slug": "monrovia",
-      "propertyRowCount": 9588,
-      "uniqueAinCount": 9588,
+      "propertyRowCount": 9591,
+      "uniqueAinCount": 9591,
       "areas": []
     },
     {
       "city": "Unlabeled situs",
       "slug": "unlabeled-situs",
-      "propertyRowCount": 3528,
-      "uniqueAinCount": 3489,
+      "propertyRowCount": 3529,
+      "uniqueAinCount": 3490,
       "areas": []
     },
     {
@@ -60702,6 +60708,42 @@
           "city": "Monrovia",
           "count": 19,
           "slug": "monrovia"
+        }
+      ],
+      "primaryCity": "Monrovia"
+    },
+    {
+      "id": "RUN-1396-2026-12-29-horizon",
+      "title": "RUN-1396 — perpetual horizon v1 (always-on)",
+      "stream": "serial",
+      "date": "2026-12-29",
+      "validCount": 4,
+      "checks": 45,
+      "start": "2026-12-29T23:08:18.322Z",
+      "end": "8524-001-020",
+      "nextCursor": "8524-001-021",
+      "stop": "SESSION_CAP_KEEP_GOING",
+      "jumps": [
+        {
+          "at": "8523-021-025",
+          "streak": 20,
+          "to": "8524-001-001",
+          "reason": "MAPBOOK_ROLLOVER"
+        }
+      ],
+      "started": null,
+      "ended": "2026-12-29T23:13:37.873Z",
+      "isAggregate": false,
+      "cities": [
+        {
+          "city": "Monrovia",
+          "count": 3,
+          "slug": "monrovia"
+        },
+        {
+          "city": "Unlabeled situs",
+          "count": 1,
+          "slug": "unlabeled-situs"
         }
       ],
       "primaryCity": "Monrovia"
