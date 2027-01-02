@@ -1632,6 +1632,7 @@
         "8525-001",
         "8526-001",
         "8526-005",
+        "8526-006",
         "8526-008",
         "8526-010",
         "8526-011",
@@ -1639,13 +1640,6 @@
         "8526-013"
     ],
     "horizonQueue": [
-        {
-            "book": 8526,
-            "page": 15,
-            "hits": 3,
-            "firstValidParcel": 20,
-            "key": "8526-015"
-        },
         {
             "book": 8526,
             "page": 2,
@@ -1682,7 +1676,7 @@
             "key": "8526-007"
         }
     ],
-    "nextCursor": "8526-006-024",
+    "nextCursor": "8526-015-028",
     "algorithm": "perpetual-horizon-v1",
     "loopIntervalSec": 90,
     "jumps": [
@@ -12688,6 +12682,13 @@
             "to": "8526-006-020",
             "reason": "SOFT_JUMP",
             "hits": 3
+        },
+        {
+            "at": "8526-006-060",
+            "streak": 12,
+            "to": "8526-015-020",
+            "reason": "SOFT_JUMP",
+            "hits": 3
         }
     ],
     "completedRuns": [
@@ -14096,14 +14097,15 @@
         "RUN-1403",
         "RUN-1404",
         "RUN-1405",
-        "RUN-1406"
+        "RUN-1406",
+        "RUN-1407"
     ],
     "validCountRun009": 159,
-    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1406-2027-01-01-horizon",
+    "lastRunDir": "/home/runner/work/apn-horizon-sweep/apn-horizon-sweep/runs/RUN-1407-2027-01-01-horizon",
     "indefinite": true,
     "validCountRun010": 64,
     "validCountRUN011": 17,
-    "lastAlwaysOnAt": "2027-01-01T18:27:16.544Z",
+    "lastAlwaysOnAt": "2027-01-01T23:59:54.506Z",
     "lastAlwaysOnStop": "SESSION_CAP_KEEP_GOING",
     "validCountRUN012": 99,
     "validCountRUN013": 60,
@@ -15499,5 +15501,6 @@
     "validCountRUN1403": 33,
     "validCountRUN1404": 32,
     "validCountRUN1405": 28,
-    "validCountRUN1406": 30
+    "validCountRUN1406": 30,
+    "validCountRUN1407": 27
 }
